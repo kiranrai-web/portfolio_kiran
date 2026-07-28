@@ -79,7 +79,7 @@ export default function HeroSection() {
               }}
             >
               <a
-                href="/resume.pdf"
+                href="resume.pdf"
                 download
                 className="send-btn"
                 style={{
